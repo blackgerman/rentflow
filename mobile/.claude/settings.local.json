@@ -1,0 +1,15 @@
+{
+  "permissions": {
+    "allow": [
+      "Bash(find /Users/abiguime/devspace/local/dadja-ideation/rentflow/mobile/android -type f \\\\\\(-name build.gradle -o -name google-services.json -o -name *.java -o -name *.kt \\\\\\))",
+      "Bash(grep:*)",
+      "Bash(flutter pub:*)",
+      "Bash(find /Users/abiguime/devspace/local/dadja-ideation/rentflow/frontend/src -type f -name *login* -o -name *auth*)",
+      "Bash(docker ps:*)",
+      "Bash(docker compose:*)",
+      "Bash(curl -s http://localhost:3001/api/health)",
+      "Bash(curl:*)",
+      "Bash(ipconfig getifaddr:*)"
+    ]
+  }
+}
